@@ -5,8 +5,6 @@ from food import generate_random_food_position
 
 
 class Game:
-    """Базовый класс игры. Отвечает за создание окна Pygame,
-    запуск главного цикла обработки событий и генерацию позиции еды."""
 
     def __init__(self):
         # Инициализация библиотеки Pygame
@@ -28,8 +26,7 @@ class Game:
         print(f"[Game] Сгенерирована позиция еды: {self.food_position}")
 
     def run(self):
-        """Главный цикл игры. Обрабатывает события, обновляет экран,
-        ограничивает частоту кадров до SNAKE_SPEED."""
+        
         self.running = True
 
         while self.running:
