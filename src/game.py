@@ -3,7 +3,6 @@ import pygame
 from config import SCREEN_WIDTH, SCREEN_HEIGHT, SNAKE_SPEED, BLACK, RED
 from food import generate_random_food_position
 
-
 class Game:
 
     def __init__(self):
