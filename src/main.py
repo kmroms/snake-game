@@ -3,7 +3,6 @@ from game import Game
 
 
 def main():
-    """Создаёт объект игры и запускает главный цикл."""
     game = Game()
     game.run()
 
