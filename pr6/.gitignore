@@ -1,0 +1,7 @@
+exe_demo/build/ 
+exe_demo/dist/ 
+exe_demo/output/ 
+snake_game/build/ 
+snake_game/dist/ 
+__pycache__/ 
+*.pyc 
